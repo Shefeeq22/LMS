@@ -33,4 +33,6 @@ class Lesson(models.Model):
 
     url = models.URLField(null = True)
 
+    created_at = models.DateTimeField(auto_now_add = True)
+
     module = models.ForeignKey(Module,on_delete = models.CASCADE,related_name = "lessons")

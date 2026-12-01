@@ -48,6 +48,6 @@ class LessonSerilaizer(serializers.ModelSerializer):
 
         model = Lesson
 
-        fields = ["id","title","content","url","module"]
+        fields = ["id","title","content","url","created_at","module"]
 
-        read_only_fields = ["id","module"]
+        read_only_fields = ["id","created_at","module"]

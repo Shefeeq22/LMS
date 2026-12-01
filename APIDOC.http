@@ -17,8 +17,8 @@ POST http://127.0.0.1:8000/accounts/token/
 Content-Type: application/json
 
 {
-    "username":"saneesh",
-    "password":"Saneesh@123"
+    "username":"suresh",
+    "password":"Suresh@123"
 }
 
 #api call for list trainer's credentials
@@ -69,9 +69,9 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 
 #api call for retrieve a single course detail
 ###
-GET http://127.0.0.1:8000/courses/2/
+GET http://127.0.0.1:8000/courses/1/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
 
 #api call for update course
 ###
@@ -152,4 +152,20 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
   "module": 1
 }
 
+
+#api call for create enrollment
+###
+POST http://127.0.0.1:8000/enroll/
+Content-Type: application/json
+Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
+
+{
+  "course":2
+}
+
+#api call for list enrollment
+###
+GET http://127.0.0.1:8000/enroll/
+Content-Type: application/json
+Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
 

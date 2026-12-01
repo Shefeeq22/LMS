@@ -49,7 +49,7 @@ class ModuleCreateView(APIView):
 
         form_data = request.data
 
-        course_object = get_object_or_404(Course,id = pk)
+        course_object = get_object_or_404(Course,id = pk,trainer = request.user)
 
         serializer_instance = ModuleSerializer(data = form_data)
 
@@ -85,7 +85,7 @@ class LessonCreateView(APIView):
     
         form_data = request.data
     
-        module_object = get_object_or_404(Module,id = pk)
+        module_object = get_object_or_404(Module,id = pk,course__trainer = request.user)
     
         serializer_instance = LessonSerilaizer(data = form_data)
     
@@ -110,6 +110,7 @@ class LessonRetrieveUpdateDeleteView(RetrieveUpdateDestroyAPIView):
     def get_queryset(self):
     
         return Lesson.objects.filter(module__course__trainer = self.request.user)
+
 
 
 

@@ -21,3 +21,13 @@ class IsOwner(BasePermission):
             return obj.module.course.trainer == request.user
 
         return False
+
+class IsEnrollmentOwner(BasePermission):
+
+    def has_permission(self, request, view):
+
+        return (request.user.is_authenticated and request.user.role == "Student")
+
+    def has_object_permission(self, request, view, obj):
+        
+        return obj.student == request.user
