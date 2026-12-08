@@ -17,8 +17,8 @@ POST http://127.0.0.1:8000/accounts/token/
 Content-Type: application/json
 
 {
-    "username":"suresh",
-    "password":"Suresh@123"
+    "username":"jyothish",
+    "password":"Jyothish@123"
 }
 
 #api call for list trainer's credentials
@@ -167,5 +167,45 @@ Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
 ###
 GET http://127.0.0.1:8000/enroll/
 Content-Type: application/json
-Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+
+#api call for create review
+###
+POST http://127.0.0.1:8000/reviews/
+Content-Type: application/json
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+
+{
+  "course":1,
+  "rating":4.3,
+  "feedback":"Excellent course! The explanations are clear and easy to understand."
+}
+
+#api call for list review
+###
+GET http://127.0.0.1:8000/reviews/
+Accept: application/json
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+
+#api call for retrieve a review
+###
+GET http://127.0.0.1:8000/reviews/1/
+Accept: application/json
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+
+#api call for update review
+###
+PUT http://127.0.0.1:8000/reviews/1/
+Content-Type: application/json
+Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+
+{
+  "id": 1,
+  "rating": 4.6,
+  "feedback": "Excellent course! The explanations are clear and easy to understand.",
+  "created_at": "2026-12-08T16:31:05.223350Z",
+  "updated_at": "2026-12-08T16:31:05.223414Z",
+  "student": 1,
+  "course": 1
+}
 
