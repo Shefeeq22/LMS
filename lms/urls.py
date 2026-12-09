@@ -28,6 +28,7 @@ from education.views import LessonCreateView
 from education.views import LessonRetrieveUpdateDeleteView
 from enrollment.views import EnrollmentListCreateView
 from review.views import ReviewListCreateView,ReviewRetrieveUpdateDeleteView
+from task_management.views import TaskCreateView,TaskRetrieveUpdateDeleteView
 
 urlpatterns = [
     path('admin/', admin.site.urls),
@@ -44,4 +45,6 @@ urlpatterns = [
     path('enroll/',EnrollmentListCreateView.as_view()),
     path('reviews/',ReviewListCreateView.as_view()),
     path('reviews/<int:pk>/',ReviewRetrieveUpdateDeleteView.as_view()),
+    path('task/sub/',TaskCreateView.as_view()),
+    path('task/sub/<int:pk>/',TaskRetrieveUpdateDeleteView.as_view()),
 ]

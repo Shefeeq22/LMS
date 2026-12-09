@@ -17,8 +17,8 @@ POST http://127.0.0.1:8000/accounts/token/
 Content-Type: application/json
 
 {
-    "username":"jyothish",
-    "password":"Jyothish@123"
+    "username":"imran",
+    "password":"Imran@123"
 }
 
 #api call for list trainer's credentials
@@ -209,3 +209,37 @@ Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
   "course": 1
 }
 
+
+#api call for create task
+###
+POST http://127.0.0.1:8000/task/sub/
+Content-Type: application/json
+Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+
+{
+  "module":2,
+  "title":"Django Assignment 1",
+  "description":"Build a simple CRUD application"
+}
+
+#api call list a task
+###
+GET http://127.0.0.1:8000/task/sub/2/
+Accept: application/json
+Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+
+#api call for update task
+###
+PUT http://127.0.0.1:8000/task/sub/1/
+Content-Type: application/json
+Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+
+{
+  "id": 1,
+  "title": "python Assignment",
+  "description": "Write a python program to check palindrome numbers.",
+  "files": null,
+  "created_at": "2026-12-09T14:57:26.965551Z",
+  "updated_at": "2026-12-09T14:57:26.965601Z",
+  "module": 1
+}

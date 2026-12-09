@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     "education",
     "enrollment",
     "review",
+    "task_management",
 ]
 
 MIDDLEWARE = [
