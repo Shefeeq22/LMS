@@ -9,7 +9,7 @@ A backend REST API built with Django and Django REST Framework for managing user
 - Trainer profile view and update
 
 ## Tech Stack
-Python, Django, Django REST Framework, SQLite
+Python, Django, Django REST Framework
 
 ## Setup
 1. Clone the repo: `git clone https://github.com/Shefeeq22/LMS.git`
