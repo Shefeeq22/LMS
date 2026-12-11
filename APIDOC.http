@@ -6,7 +6,7 @@ Content-Type: application/json
 {
     "username":"jabir",
     "email":"jabir12@gmail.com",
-    "password":"Jabir@123",
+    "password":"<your password>",
     "phone":"6203137720",
     "role":"Student"
 }
@@ -18,26 +18,26 @@ Content-Type: application/json
 
 {
     "username":"imran",
-    "password":"Imran@123"
+    "password":"<your password>"
 }
 
 #api call for list trainer's credentials
 ###
 GET http://127.0.0.1:8000/accounts/me/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 #api call for retrieve trainer profile
 ###
 GET http://127.0.0.1:8000/trainer/profile/2/
 Accept: application/json
-Authorization: Token 16ed9669ba54accdbad1c80f686bb72be242a114
+Authorization: Token <your token>
 
 #api call for update trainer profile
 ###
 PUT http://127.0.0.1:8000/trainer/profile/2/
 Content-Type: application/json
-Authorization: Token 16ed9669ba54accdbad1c80f686bb72be242a114
+Authorization: Token <your token>
 
 {
   "id": 2,
@@ -52,7 +52,7 @@ Authorization: Token 16ed9669ba54accdbad1c80f686bb72be242a114
 ###
 POST http://127.0.0.1:8000/courses/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
     "title":"Django",
@@ -65,19 +65,19 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 GET http://127.0.0.1:8000/courses/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 #api call for retrieve a single course detail
 ###
 GET http://127.0.0.1:8000/courses/1/
 Accept: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 #api call for update course
 ###
 PUT http://127.0.0.1:8000/courses/2/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "id": 2,
@@ -94,7 +94,7 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 POST http://127.0.0.1:8000/courses/2/modules/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "title":"Data Analysis and Visualization",
@@ -105,13 +105,13 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 GET http://127.0.0.1:8000/modules/2/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 #api call for update module
 ###
 PUT http://127.0.0.1:8000/modules/2/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "id": 2,
@@ -124,7 +124,7 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 POST http://127.0.0.1:8000/modules/4/lessons/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "title": "Exploratory Data Analysis (EDA)",
@@ -136,13 +136,13 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 GET http://127.0.0.1:8000/lessons/2/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 #api call for update lesson
 ###
 PUT http://127.0.0.1:8000/lessons/2/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "id": 2,
@@ -157,7 +157,7 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 POST http://127.0.0.1:8000/enroll/
 Content-Type: application/json
-Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
+Authorization: Token <your token>
 
 {
   "course":2
@@ -167,13 +167,13 @@ Authorization: Token a412fa80e878bb76e22fd074250b84ab6ba346cb
 ###
 GET http://127.0.0.1:8000/enroll/
 Content-Type: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 #api call for create review
 ###
 POST http://127.0.0.1:8000/reviews/
 Content-Type: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 {
   "course":1,
@@ -185,19 +185,19 @@ Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
 ###
 GET http://127.0.0.1:8000/reviews/
 Accept: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 #api call for retrieve a review
 ###
 GET http://127.0.0.1:8000/reviews/1/
 Accept: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 #api call for update review
 ###
 PUT http://127.0.0.1:8000/reviews/1/
 Content-Type: application/json
-Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
+Authorization: Token <your token>
 
 {
   "id": 1,
@@ -214,7 +214,7 @@ Authorization: Token cb86d2f998b3d3219b1bdf5f6562ca5e35d48057
 ###
 POST http://127.0.0.1:8000/task/sub/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "module":2,
@@ -226,13 +226,13 @@ Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
 ###
 GET http://127.0.0.1:8000/task/sub/2/
 Accept: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 #api call for update task
 ###
 PUT http://127.0.0.1:8000/task/sub/1/
 Content-Type: application/json
-Authorization: Token daafaccf3b42b73c0b201510192d12ed2c5da9ad
+Authorization: Token <your token>
 
 {
   "id": 1,
